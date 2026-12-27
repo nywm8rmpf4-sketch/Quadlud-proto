@@ -1,0 +1,20 @@
+name: Single mask benchmark
+on:
+  push:
+    branches: ['lab/grid-mask-r118']
+permissions:
+  contents: read
+jobs:
+  benchmark:
+    if: github.event.repository.private == false && github.repository == 'nywm8rmpf4-sketch/Quadlud-proto' && github.ref == 'refs/heads/lab/grid-mask-r118' && github.event.created == true && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Aggregate counts only
+        run: |
+          ulimit -c 0
+          python3 -IB pilot.py
