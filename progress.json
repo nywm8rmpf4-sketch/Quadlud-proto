@@ -17,5 +17,39 @@
       "2": 0,
       "3": 0
     }
+  },
+  {
+    "event": "final",
+    "checkpoint": 0,
+    "utc": 1798448888.7595472,
+    "start": 1798448866.1130831,
+    "elapsed_s": 22.646465361999986,
+    "cpu_s": 20.836231232,
+    "counts": {
+      "attempts": 6453,
+      "verified": 1105,
+      "blocked": 3888,
+      "profile_cap": 392,
+      "lineage_cap": 529,
+      "full": 1068
+    },
+    "techniques": {
+      "remainder": 11039,
+      "single": 7567,
+      "position": 1249,
+      "pair": 247,
+      "multi_pair": 222,
+      "cage_support": 228,
+      "residual": 184
+    },
+    "distinct_families": 43,
+    "engine": "generic-cages-6-v1",
+    "selected": 576,
+    "selected_engine": {
+      "0": 144,
+      "1": 144,
+      "2": 144,
+      "3": 144
+    }
   }
 ]
