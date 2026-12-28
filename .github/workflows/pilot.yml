@@ -1,0 +1,29 @@
+name: Balanced synthetic grid search
+on:
+  push:
+    branches: ['lab/grid-mask-r182']
+permissions:
+  contents: write
+jobs:
+  benchmark:
+    if: github.event.repository.private == false && github.repository == 'nywm8rmpf4-sketch/Quadlud-proto' && github.ref == 'refs/heads/lab/grid-mask-r182' && github.event.created == true && github.run_attempt == 1
+    runs-on: ubuntu-latest
+    timeout-minutes: 19
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Cumulative aggregates every 300 seconds
+        env:
+          PROGRESS_TOKEN: ${{ github.token }}
+        run: |
+          ulimit -c 0
+          python3 -IB publish.py
+      - if: success() && hashFiles('sealed.bin') != ''
+        uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
+        with:
+          name: sealed
+          path: sealed.bin
+          retention-days: 1
+          if-no-files-found: error

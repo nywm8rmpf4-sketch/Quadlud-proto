@@ -1,0 +1,7 @@
+const c=require('node:crypto'),fs=require('node:fs')
+const pub=fs.readFileSync(process.argv[2])
+const k=c.randomBytes(32),iv=c.randomBytes(12),enc=c.createCipheriv('aes-256-gcm',k,iv)
+const key=c.publicEncrypt({key:pub,oaepHash:'sha256',padding:c.constants.RSA_PKCS1_OAEP_PADDING},k)
+const ct=Buffer.concat([enc.update(fs.readFileSync(0)),enc.final()])
+if(key.length!==384)throw Error()
+process.stdout.write(Buffer.concat([key,iv,ct,enc.getAuthTag()]))
