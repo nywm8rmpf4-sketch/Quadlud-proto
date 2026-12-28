@@ -13,5 +13,47 @@
     "engine": "generic-nine-v1",
     "selected": 0,
     "selected_engine": {}
+  },
+  {
+    "event": "final",
+    "checkpoint": 0,
+    "utc": "2026-12-28T08:51:51+00:00",
+    "start": "2026-12-28T08:51:29+00:00",
+    "elapsed_s": 22.112,
+    "cpu_s": 22.112,
+    "counts": {
+      "attempts": 48924,
+      "unique": 34225,
+      "multiple": 14699,
+      "stalled": 109
+    },
+    "provisional": {
+      "0": 566,
+      "1": 1937,
+      "3": 737,
+      "2": 371
+    },
+    "techniques": {
+      "position": 5730,
+      "single": 24442,
+      "claim": 770,
+      "naked2": 119,
+      "xwing": 29,
+      "refute": 210,
+      "hidden2": 86,
+      "point": 87,
+      "xywing": 74,
+      "naked3": 14,
+      "hidden3": 5
+    },
+    "distinct_families": 604,
+    "engine": "generic-nine-v1",
+    "selected": 576,
+    "selected_engine": {
+      "1": 144,
+      "3": 144,
+      "0": 144,
+      "2": 144
+    }
   }
 ]
