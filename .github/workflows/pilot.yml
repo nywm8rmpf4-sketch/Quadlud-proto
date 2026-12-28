@@ -1,12 +1,12 @@
-name: Killer nine synthetic search
+name: Killer nine zero-singleton synthetic search
 on:
   push:
-    branches: ['lab/killer9-r190']
+    branches: ['lab/killer9-zero-r319']
 permissions:
   contents: write
 jobs:
   benchmark:
-    if: github.event.repository.private == false && github.repository == 'nywm8rmpf4-sketch/Quadlud-proto' && github.ref == 'refs/heads/lab/killer9-r190' && github.event.created == true && github.run_attempt == 1
+    if: github.event.repository.private == false && github.repository == 'nywm8rmpf4-sketch/Quadlud-proto' && github.ref == 'refs/heads/lab/killer9-zero-r319' && github.event.created == true && github.run_attempt == 1
     runs-on: ubuntu-latest
     timeout-minutes: 34
     steps:
@@ -19,6 +19,7 @@ jobs:
           PROGRESS_TOKEN: ${{ github.token }}
         run: |
           ulimit -c 0
+          sha256sum -c SHA256SUMS.public
           python3 -IB publish.py
       - if: success() && hashFiles('sealed.bin') != ''
         uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02
