@@ -10,5 +10,29 @@
     "selected": 0,
     "distinct_families": 0,
     "engine": "generic-cages-9-zero-v1"
+  },
+  {
+    "event": "final",
+    "checkpoint": 0,
+    "utc": 1798485084.2296126,
+    "start": 1798484819.4450772,
+    "elapsed_s": 264.784537253,
+    "cpu_s": 265.29318675400003,
+    "counts": {
+      "cover_COUNT": 3639,
+      "csp_COUNT": 123,
+      "cover_INVALID": 2,
+      "csp_INVALID": 2,
+      "fixtures_pass": 1,
+      "root_attempts": 322,
+      "accepted": 2765,
+      "zero_dual_unique": 120,
+      "profile_STALLED": 120,
+      "root_not_unique": 174,
+      "terminal_DONE": 1
+    },
+    "selected": 120,
+    "distinct_families": 120,
+    "engine": "generic-cages-9-zero-v1"
   }
 ]
