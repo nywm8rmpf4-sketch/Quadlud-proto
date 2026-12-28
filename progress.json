@@ -14,5 +14,37 @@
     "selected_engine": {
       "expert": 0
     }
+  },
+  {
+    "event": "final",
+    "checkpoint": 0,
+    "utc": 1798448577.612911,
+    "start": 1798448455.2924416,
+    "elapsed_s": 122.32047106499999,
+    "cpu_s": 193.16532325100002,
+    "counts": {
+      "attempts": 379,
+      "unique": 377,
+      "lower": 321,
+      "expert": 56,
+      "sparse_edges": 2
+    },
+    "techniques": {
+      "RELATION_PROPAGATION": 1114,
+      "TRIPLE_CONSTRAINT": 707,
+      "RELATION_CLOSURE": 22195,
+      "BALANCE_QUOTA": 118,
+      "LINE_DOMAIN_SUPPORT": 565,
+      "ASSUMPTION_CONTRADICTION": 139,
+      "BALANCE_RELATION": 103,
+      "RELATION_BALANCE_COMPONENT": 3,
+      "RELATION_BALANCE": 9
+    },
+    "distinct_families": 56,
+    "engine": "pinned-sun-moon-v2",
+    "selected": 56,
+    "selected_engine": {
+      "expert": 56
+    }
   }
 ]
