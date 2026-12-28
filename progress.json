@@ -1,0 +1,17 @@
+[
+  {
+    "event": "start",
+    "checkpoint": 0,
+    "utc": "2026-12-28T07:33:55+00:00",
+    "start": "2026-12-28T07:33:55+00:00",
+    "elapsed_s": 0.0,
+    "cpu_s": 0.12,
+    "counts": {},
+    "provisional": {},
+    "techniques": {},
+    "distinct_families": 0,
+    "engine": "ready",
+    "engine_results": {},
+    "phase": "search"
+  }
+]
