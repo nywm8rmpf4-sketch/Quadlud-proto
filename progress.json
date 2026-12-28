@@ -18,5 +18,47 @@
       "2": 0,
       "3": 0
     }
+  },
+  {
+    "event": "final",
+    "checkpoint": 0,
+    "utc": 1798449877.543819,
+    "start": 1798449768.9010484,
+    "elapsed_s": 108.64277365999999,
+    "cpu_s": 105.906416948,
+    "counts": {
+      "attempts": 6861,
+      "trial_limit": 1405,
+      "counter_limit": 2,
+      "unresolved": 186,
+      "size_or_quota": 4684,
+      "repeat": 1,
+      "straight": 7
+    },
+    "techniques": {
+      "exit": 19272,
+      "full": 6547,
+      "separate": 13871,
+      "trial_wave_0": 1074,
+      "trial_wave_1": 842,
+      "propagated_trial": 816,
+      "passage": 2
+    },
+    "distinct_families": 576,
+    "engine": "generic-orthogonal-v1",
+    "selected": 576,
+    "provisional": {
+      "5": 8,
+      "7": 260,
+      "8": 108,
+      "6": 196,
+      "9": 4
+    },
+    "selected_engine": {
+      "0": 144,
+      "1": 144,
+      "2": 144,
+      "3": 144
+    }
   }
 ]
