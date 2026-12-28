@@ -1,0 +1,21 @@
+[
+  {
+    "event": "start",
+    "checkpoint": 0,
+    "utc": 1798449430.0152278,
+    "start": 1798449430.0151954,
+    "elapsed_s": 3.394099999809441e-05,
+    "cpu_s": 0.06903003,
+    "counts": {},
+    "techniques": {},
+    "distinct_families": 0,
+    "engine": "generic-cages-9-v1",
+    "selected": 0,
+    "selected_engine": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  }
+]
