@@ -1,0 +1,22 @@
+[
+  {
+    "event": "start",
+    "checkpoint": 0,
+    "utc": 1798449768.9010787,
+    "start": 1798449768.9010484,
+    "elapsed_s": 3.2816000000934764e-05,
+    "cpu_s": 0.023058832,
+    "counts": {},
+    "techniques": {},
+    "distinct_families": 0,
+    "engine": "generic-orthogonal-v1",
+    "selected": 0,
+    "provisional": {},
+    "selected_engine": {
+      "0": 0,
+      "1": 0,
+      "2": 0,
+      "3": 0
+    }
+  }
+]
