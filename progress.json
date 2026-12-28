@@ -1,0 +1,17 @@
+[
+  {
+    "event": "start",
+    "checkpoint": 0,
+    "utc": "2026-12-28T08:51:29+00:00",
+    "start": "2026-12-28T08:51:29+00:00",
+    "elapsed_s": 0.0,
+    "cpu_s": 0.029,
+    "counts": {},
+    "provisional": {},
+    "techniques": {},
+    "distinct_families": 0,
+    "engine": "generic-nine-v1",
+    "selected": 0,
+    "selected_engine": {}
+  }
+]
