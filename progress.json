@@ -333,5 +333,45 @@
       "tier3": 1015,
       "tier2": 575
     }
+  },
+  {
+    "event": "progress",
+    "checkpoint": 9,
+    "utc": "2026-12-28T08:18:55+00:00",
+    "start": "2026-12-28T07:33:55+00:00",
+    "elapsed_s": 2700.0,
+    "cpu_s": 3109.64,
+    "counts": {
+      "attempts": 28352387,
+      "multiple": 6040741,
+      "unique": 1029414,
+      "duplicate": 21282232,
+      "lineage_reuse": 28304
+    },
+    "provisional": {
+      "tier0": 802621,
+      "tier1": 143095,
+      "tier3": 80350,
+      "tier2": 3348
+    },
+    "techniques": {
+      "single": 22543174,
+      "position": 855902,
+      "claim": 83611,
+      "refute": 104761,
+      "naked2": 29249,
+      "point": 12323,
+      "hidden2": 8817,
+      "naked3": 135
+    },
+    "distinct_families": 49,
+    "engine": "ready",
+    "engine_results": {
+      "submitted": 1983,
+      "verified": 1982,
+      "tier1": 354,
+      "tier3": 1041,
+      "tier2": 587
+    }
   }
 ]
