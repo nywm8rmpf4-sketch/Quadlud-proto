@@ -13,5 +13,47 @@
     "engine": "ready",
     "engine_results": {},
     "phase": "search"
+  },
+  {
+    "event": "progress",
+    "checkpoint": 1,
+    "utc": "2026-12-28T08:50:29+00:00",
+    "start": "2026-12-28T08:45:29+00:00",
+    "elapsed_s": 300.0,
+    "cpu_s": 439.69,
+    "counts": {
+      "attempts": 1479849,
+      "multiple": 568099,
+      "unique": 124685,
+      "duplicate": 787065,
+      "stalled": 1439,
+      "lineage_reuse": 2229
+    },
+    "provisional": {
+      "tier0": 80978,
+      "tier1": 38704,
+      "tier2": 3564
+    },
+    "techniques": {
+      "single": 2644029,
+      "position": 163691,
+      "claim": 5291,
+      "point": 156,
+      "naked2": 239,
+      "hidden2": 56
+    },
+    "distinct_families": 48,
+    "engine": "ready",
+    "engine_results": {
+      "submitted": 1199,
+      "verified": 1199,
+      "tier0": 819,
+      "selected0": 103,
+      "tier1": 199,
+      "selected1": 150,
+      "profile_cap": 789,
+      "tier2": 181,
+      "selected2": 112
+    }
   }
 ]
