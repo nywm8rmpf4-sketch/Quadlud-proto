@@ -1,0 +1,18 @@
+[
+  {
+    "event": "start",
+    "checkpoint": 0,
+    "utc": 1798448455.292467,
+    "start": 1798448455.2924416,
+    "elapsed_s": 2.66300000006936e-05,
+    "cpu_s": 0.20048536099999997,
+    "counts": {},
+    "techniques": {},
+    "distinct_families": 0,
+    "engine": "pinned-sun-moon-v2",
+    "selected": 0,
+    "selected_engine": {
+      "expert": 0
+    }
+  }
+]
